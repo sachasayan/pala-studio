@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pala · Wheel loader — Le Cave</title><style>
+*{box-sizing:border-box}body{margin:0;background:#151719;color:#f6f5f1;font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif;overflow:hidden;user-select:none}
+canvas{position:fixed;inset:0;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+header,footer{position:fixed;left:3.4vw;right:3.4vw;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none;transition:opacity .22s}header{top:4.8vh}footer{bottom:4.8vh;align-items:center}
+small{font:600 11px ui-monospace,monospace;letter-spacing:2.1px;color:#ffc259}h1{font-weight:530;letter-spacing:-1.5px;font-size:clamp(24px,3vw,42px);margin:6px 0}p{color:#b8bbbc;letter-spacing:.35px;margin:0;font-size:13px}
+nav{pointer-events:auto;display:flex;padding:4px;border-radius:10px;background:#111416c9;border:1px solid #ffffff26;gap:3px}button{border:0;background:none;color:#e6e6e6;cursor:pointer;padding:10px 15px;font:500 13px -apple-system,BlinkMacSystemFont,Arial,sans-serif;border-radius:6px;transition:background .18s}button:hover{background:#ffffff18}button[aria-pressed=true]{background:#ffc259;color:#17191a}button:focus-visible{outline:2px solid white}
+#show{display:none;position:fixed;bottom:12px;right:12px;opacity:.12}.hidden #show:hover{opacity:1}.hidden #show{display:block}.hidden header,.hidden footer{display:none}
+#loading{position:fixed;top:48%;text-align:center;width:100%;color:#ffc259;pointer-events:none}
+@media(max-width:740px){header,footer{flex-direction:column;gap:14px;align-items:center;text-align:center}footer p{display:none}button{font-size:12px;padding:9px}small{font-size:10px}h1{font-size:24px}p{font-size:11px}}
+@media(max-height:520px){header,footer{flex-direction:row;text-align:left}header p,footer p,small{display:none}h1{font-size:22px}button{padding:7px}}
+section{display:grid;gap:8px;align-items:end}section nav{justify-content:space-between}section button{flex:1 1 50%;white-space:nowrap;padding:10px 13px}
+.locations button{font-size:12px}.locations button[aria-pressed=true]{background:#414449;color:white}
+header>div,footer p{text-shadow:0 1px 7px #000,0 1px 4px #0008}header p,footer p{color:#eee}
+header>div{padding:10px 12px;margin:-10px -12px;background:radial-gradient(ellipse at 40% 50%,#0004,transparent 73%)}
+@media(max-width:850px){header{top:3vh}section button,.locations button{font-size:11px;padding:8px 7px}footer p{display:none}footer{justify-content:center}}
+@media(max-width:740px) and (min-height:521px){header{gap:10px}h1{margin:3px}section{gap:4px}}
+@media(max-height:520px){section{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px}section button,.locations button{font-size:10px;padding:5px}header>div{display:none}header{justify-content:center}}
+</style></head><body><canvas></canvas>
+<header><div><small>LE CAVE &nbsp; / &nbsp; PALA</small><h1>Wheel loader</h1><p>Weathered &nbsp;·&nbsp; 10,000 triangles</p></div><section><nav aria-label="Lighting"><button id="lit" aria-pressed="true">Full fidelity</button><button id="wire" aria-pressed="false">Wireframe</button></nav>
+<nav class="locations" aria-label="Environment"><button data-i="0" aria-pressed="true">Studio</button><button data-i="1">Courtyard</button></nav></section></header>
+<footer><p>Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Right-drag to pan</p><nav><button id="spin" aria-pressed="false">Auto orbit</button><button id="rear">Rear view</button><button id="reset">Reset</button><button id="hide" title="Hide controls (H)">Hide UI</button></nav></footer><button id="show">Show UI</button>
+<div id="loading">Preparing studio…</div>
+<script>window.onerror=(m)=>document.getElementById('loading').textContent=m;window.onunhandledrejection=e=>document.getElementById('loading').textContent=e.reason</script>
+<script type="module">/*bundle*/</script></body></html>

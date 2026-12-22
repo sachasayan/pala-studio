@@ -1,0 +1,7 @@
+node_modules/
+.bake/
+.venv/
+test-results/
+__pycache__/
+.DS_Store
+src/packed.json
